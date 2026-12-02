@@ -34,6 +34,8 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Lovable App" },
+      { name: "apple-mobile-web-app-title", content: "מצהלות חתנים" },
+      { name: "theme-color", content: "#5a1030" },
       { name: "description", content: "Joyful Vessels is a Hebrew-language management app for a non-profit organization." },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "Lovable App" },
@@ -45,6 +47,11 @@ export const Route = createRootRoute({
       { name: "twitter:description", content: "Joyful Vessels is a Hebrew-language management app for a non-profit organization." },
     ],
     links: [
+      { rel: "icon", href: "/favicon.ico", sizes: "any" },
+      { rel: "icon", type: "image/png", sizes: "48x48", href: "/favicon-48.png" },
+      { rel: "icon", type: "image/png", sizes: "192x192", href: "/icon-192.png" },
+      { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
+      { rel: "manifest", href: "/site.webmanifest" },
       {
         rel: "stylesheet",
         href: appCss,
